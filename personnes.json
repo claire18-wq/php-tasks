@@ -3,6 +3,12 @@
         "prenom": "Clair",
         "nom": "Doline",
         "adresse": "Ouakam",
+        "tel": "789295346"
+    },
+    {
+        "prenom": "Jude ",
+        "nom": "Bela",
+        "adresse": "sicap baobab",
         "tel": "789295345"
     }
 ]

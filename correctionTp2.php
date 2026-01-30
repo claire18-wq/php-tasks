@@ -34,7 +34,7 @@ if (isset($_POST['enreg'])) {
     $new_json = json_encode($tab_personnes, JSON_PRETTY_PRINT);
     //Mettre le contennu dans le fichier json. 
     file_put_contents("personnes.json", $new_json);
-    header('location:form.php');
+    header('location:correctionTp2.php');
 }
 // pour la suppresssion 
 if (isset($_GET['indice'])) {
@@ -42,7 +42,7 @@ if (isset($_GET['indice'])) {
     array_splice($tab_personnes, $indice, 1);
     $new_json = json_encode($tab_personnes, JSON_PRETTY_PRINT);
     file_put_contents("personnes.json", $new_json);
-    header('location:form.php');
+    header('location:correctionTp2.php');
 }
 // pour la modification 
 if (isset($_GET['indiceM'])){
